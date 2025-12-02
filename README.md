@@ -3,7 +3,7 @@ My Sigma Stundenplan
 [Stundenplan_Ehgartner.html](https://github.com/user-attachments/files/23877895/Stundenplan_Ehgartner.html)
 <html>
 <head>
-<title>Stundenplan</title>
+
 </head>
 <body>
 <Table Border=5 Cellspacing=3 >
